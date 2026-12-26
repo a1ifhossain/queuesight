@@ -6,6 +6,8 @@ Measures waiting times from an ordinary CCTV camera: how many people are in the 
 
 ![Live waiting times over people in a queue area](docs/demo.gif)
 
+**[Watch the video](docs/demo.mp4)** (50 seconds, with captions)
+
 *Video: MOT17-04 by Milan et al., [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/), with zones, timers and blur added. It is a street, used here as a stand-in for a branch.*
 
 ## Features
