@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Queuesight</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231f3a5f'/><circle cx='9' cy='16' r='3.5' fill='white'/><circle cx='17' cy='16' r='3.5' fill='white' opacity='.7'/><circle cx='25' cy='16' r='3.5' fill='white' opacity='.4'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Queuesight</h1>
+  <p id="status" role="status">Connecting…</p>
+</header>
+<p id="alert" role="alert" hidden></p>
+<main>
+  <section class="camera">
+    <div class="picture">
+      <img id="video" alt="Camera picture with zones and waiting times">
+      <svg id="overlay" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true"></svg>
+    </div>
+    <div class="tools">
+      <button id="add-queue">Draw a queue</button>
+      <button id="add-counter">Draw a counter</button>
+      <button id="finish" hidden>Finish shape</button>
+      <button id="cancel" hidden>Cancel</button>
+      <span id="hint"></span>
+    </div>
+    <ul id="zones"></ul>
+  </section>
+  <section class="numbers">
+    <dl>
+      <div><dt>In the queue</dt><dd id="in_queue">–</dd></div>
+      <div><dt>Longest wait now</dt><dd id="longest_wait">–</dd></div>
+      <div><dt>Average wait</dt><dd id="average_wait">–</dd></div>
+      <div><dt>Average service</dt><dd id="average_service">–</dd></div>
+      <div><dt>Served</dt><dd id="served">–</dd></div>
+      <div><dt>Left without service</dt><dd id="left_without_service">–</dd></div>
+    </dl>
+    <p id="expected"></p>
+    <h2>Recent events</h2>
+    <ol id="events"></ol>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
